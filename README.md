@@ -1,6 +1,6 @@
 # SOC Strategy and Roadmap Toolkit
 
-A free toolkit to help small and mid-size SOCs, MSSP/MDR teams and security consultants decide how to run a SOC (build, hybrid or MDR), cost it, justify the budget, link detections to real risks and plan the next 12 months.
+Free SOC strategy toolkit: build vs hybrid vs MDR decision matrix, 3-year cost model, business case, risk-to-detection mapping and 12-month roadmap for small SOCs, MSSP/MDR teams and consultants.
 
 **Created by [Prashant Pahwa](https://www.linkedin.com/in/prashant-pahwa-cism/), CISM** | Security operations and governance practitioner
 
