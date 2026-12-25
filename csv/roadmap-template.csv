@@ -1,0 +1,11 @@
+Gap ID,Area,Initiative or action,Current score (0-4),Target score,Business impact,Effort (S/M/L),Owner,Start month,Duration months,Status
+G-01,Governance and Business Alignment,"Agree SOC mission, scope and service levels with the business",1,3,High,M,,,,Not started
+G-02,Incident Handling Process,Write and test severity model and escalation paths,1,3,High,S,,,,Not started
+G-03,Technology and Visibility,Close log-source gaps for identity and cloud audit logs,1,3,High,M,,,,Not started
+G-04,Detection Engineering and Threat Intelligence,Build detection catalogue and map to top risks,1,3,High,L,,,,Not started
+G-05,People and Skills,Create onboarding path and shift handover standard,2,3,Medium,S,,,,Not started
+G-06,Metrics and Continuous Improvement,Define five SOC metrics and a monthly report,1,3,Medium,S,,,,Not started
+G-07,Technology and Visibility,Add platform health monitoring for log pipelines,2,3,Medium,M,,,,Not started
+G-08,Incident Handling Process,Run first tabletop exercise on ransomware,2,3,Medium,S,,,,Not started
+G-09,Detection Engineering and Threat Intelligence,Set up monthly detection tuning review,2,3,Low,S,,,,Not started
+G-10,People and Skills,Cross-train analysts to remove single points of failure,2,3,Low,M,,,,Not started

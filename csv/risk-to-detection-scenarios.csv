@@ -1,0 +1,13 @@
+ID,Risk scenario,Likely ATT&CK tactics,Log sources needed
+R-01,Ransomware on endpoints and servers,"Initial Access, Execution, Lateral Movement, Impact","EDR, directory service, file server, backup logs"
+R-02,Business email compromise and mailbox takeover,"Initial Access, Credential Access, Collection","Email platform audit, identity provider sign-ins"
+R-03,Phishing leading to credential theft,"Initial Access, Credential Access","Email gateway, proxy, identity provider"
+R-04,Privileged account abuse or stolen admin credentials,"Privilege Escalation, Persistence, Defense Evasion","Directory service, PAM, identity provider"
+R-05,Cloud misconfiguration or exposed storage,"Initial Access, Collection, Exfiltration","Cloud audit logs, configuration monitoring"
+R-06,Data exfiltration to external storage,"Collection, Exfiltration","Proxy, DNS, DLP, cloud access logs"
+R-07,Malicious or careless insider,"Collection, Exfiltration","DLP, file access, HR leaver feed"
+R-08,Compromise through a third party or vendor access,"Initial Access, Lateral Movement","VPN, vendor accounts, remote access tools"
+R-09,Exploitation of internet-facing systems,"Initial Access, Execution","Firewall, WAF, EDR, vulnerability scanner"
+R-10,Malware beaconing to command and control,Command and Control,"DNS, proxy, EDR, firewall"
+R-11,Denial of service on public services,Impact,"Network, CDN and load balancer logs"
+R-12,Loss or tampering of logging and monitoring,Defense Evasion,"Log pipeline health, agent heartbeat, audit of changes"

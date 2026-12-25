@@ -1,0 +1,13 @@
+Criterion,What to ask,Example weight (1-5)
+24x7 coverage and response time,"Can this option staff nights, weekends and holidays at the response times we need, without burning people out?",5
+Time to value,"How soon would monitoring be effective, not just contracted or hired?",4
+Cost predictability,How stable and forecastable is the yearly cost?,3
+Control and tuning,"Can we tune detections, own the process and change priorities quickly?",3
+Talent availability and retention,Can we hire and keep the skills this needs in our location and pay band?,4
+Detection depth and threat intelligence,How broad is visibility and how good are detections and threat intelligence?,4
+Data location and privacy fit,"Where is our data processed and stored, and who can access it? (Check with your own legal advisers.)",3
+Knowledge of our business and assets,"Will analysts know our crown jewels, normal activity and escalation contacts?",3
+Scalability,"Can it handle growth, new sites, cloud and acquisitions?",3
+Exit and lock-in risk,"How easily can we switch provider or bring work back, and keep our data and detections?",2
+Management overhead,How much of our leaders' time goes into running or governing this?,3
+Customer and contract expectations,"Do customers or contracts expect a particular model, certification or evidence?",2
