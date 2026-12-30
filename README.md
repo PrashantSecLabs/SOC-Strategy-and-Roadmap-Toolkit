@@ -36,7 +36,8 @@ Free SOC strategy toolkit: build vs hybrid vs MDR decision matrix, 3-year cost m
 
 - Every number shipped in the workbook is an **illustrative placeholder**, not a market rate or benchmark. Use your own quotes and HR figures.
 - Likelihoods and impacts in the business case are judgement estimates, not measurements.
-- Not validated against a benchmark and not yet tested with a live SOC. Not legal, financial or compliance advice.
+- Designed as a structured starting point for SOC decisions. Results depend on the inputs you provide, so validate them against your own environment before acting.
+- Provided as-is under CC BY 4.0 (see [LICENSE](LICENSE)). Not legal, financial or compliance advice.
 
 ## References
 

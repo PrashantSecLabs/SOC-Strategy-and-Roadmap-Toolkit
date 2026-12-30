@@ -70,10 +70,11 @@ With the shipped example data: the Hybrid and Outsourced options are eligible, B
 
 ## 8. Limits
 
-- Self-assessment style tool. Not validated against a benchmark and not yet tested with a live SOC.
+- A structured decision aid, not a substitute for professional judgement. Results depend on your inputs, so validate them against your own environment before acting.
 - Scores and probabilities are subjective. Have someone independent challenge them.
 - Cost figures are placeholders and not market data.
 - Not legal, financial, audit or compliance advice. Data location and contract questions need your own advisers.
+- Provided as-is under CC BY 4.0 (see LICENSE), without warranty.
 
 ## 9. References
 
